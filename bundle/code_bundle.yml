@@ -1,0 +1,10 @@
+bundle:
+  type: custom
+  compute_type: compute_pool
+  language: python
+
+  compute_options:
+    # Both values are replaced at run time by sql/02_run.sql (WITH SPECIFICATION).
+    compute_pool: REPLACE_AT_RUN_TIME
+    query_warehouse: REPLACE_AT_RUN_TIME
+    runtime_version: 'V3-CPU-PY3.12'
